@@ -28,6 +28,25 @@ A **state-of-the-art, full-stack AI attendance platform** featuring real-time fa
 
 ---
 
+## Screenshots
+
+> Captured locally with clearly labelled demo seed data (no real students or face photos). Live webcam face recognition is not shown in these headless captures.
+
+![Dashboard with demo attendance stats](screenshots/dashboard.png)
+*Dashboard — demo seed: 4 registered, 3 present, 1 absent (75%).*
+
+![Student registration form](screenshots/register.png)
+*Register student form (camera not started in this capture).*
+
+![Attendance records](screenshots/records.png)
+*Attendance records for the demo seed students.*
+
+![Registered students](screenshots/students.png)
+*Registered students list (initial-letter avatars, no photos).*
+
+![Reports and export](screenshots/reports.png)
+*Reports/export summary from demo seed data.*
+
 ## 🛠️ Technology Stack
 
 - **Backend**: Python 3.10+, Flask, Flask-SocketIO, Flask-CORS, Pandas.
